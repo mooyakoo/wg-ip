@@ -1,0 +1,8 @@
+services:
+  wg-ip:
+    build: .
+    image: wg-ip:latest
+    container_name: wg-ip
+    ports:
+      - "8080:80"
+    restart: unless-stopped
